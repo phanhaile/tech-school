@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!-- saved from url=(0034)http://127.0.0.1:5500/gallery.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | CodeBridge Academy</title>
+<link href="./mobile_files/css2" rel="stylesheet">
+<link rel="stylesheet" href="./mobile_files/style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a class="logo" href="http://127.0.0.1:5500/index.html">CodeBridge</a>
+    <ul>
+      <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
+      <li><a href="http://127.0.0.1:5500/courses.html">Courses</a></li>
+      <li><a href="http://127.0.0.1:5500/about.html">About</a></li>
+      <li><a href="http://127.0.0.1:5500/gallery.html" class="active">Gallery</a></li>
+      <li><a href="http://127.0.0.1:5500/contact.html" class="nav-cta">Enrol now</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="page-hero">
+  <h1>Life at CodeBridge</h1>
+  <p>A look at the classes, the code and the projects our students create.</p>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="gallery">
+      <div class="shot img-web"><span>Web design lab</span></div>
+      <div class="shot img-python pos-left"><span>Python workshop</span></div>
+      <div class="shot img-mobile"><span>App prototype night</span></div>
+      <div class="shot img-ai pos-right"><span>Data project showcase</span></div>
+      <div class="shot img-about pos-top"><span>Evening coding class</span></div>
+      <div class="shot img-hero pos-left"><span>Hackathon weekend</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Want to be part of it?</h2>
+    <p>Join our next intake and start building your own projects.</p>
+    <a class="btn" href="http://127.0.0.1:5500/contact.html">Enrol now</a>
+  </div>
+</section>
+
+<footer>
+  <p class="brand">CodeBridge Academy</p>
+  <p>© 2019 CodeBridge Academy. All rights reserved.</p>
+</footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
